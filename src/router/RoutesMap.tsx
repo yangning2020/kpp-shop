@@ -19,7 +19,7 @@ const routesMap: RouteConfig[] = [
     element: <ShopPage />,
   },
   {
-    path: "/seo/shop/:userid/:productid",
+    path: "/seo/shop/:userid",
     element: <ShopPage />,
   },
   {
